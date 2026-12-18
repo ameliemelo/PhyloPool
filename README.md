@@ -61,5 +61,5 @@ CRBD/
 ## Datasets
 
 To use the phylogenetic trees from the project, download the datasets
-from [Zenodo](https://doi.org/10.5281/zenodo.24839015) and place the
+from [Dryad]((https://doi.org/10.5061/dryad.g4f4qrg2t) and place the
 files in the locations expected by the scripts.
